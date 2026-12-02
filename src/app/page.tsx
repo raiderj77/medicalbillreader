@@ -347,17 +347,17 @@ export default function Home() {
           <div>
             <div className="text-2xl mb-1">🔒</div>
             <p className="font-semibold text-slate-800 dark:text-slate-100 text-sm">No bill database</p>
-            <p className="text-xs text-slate-600">Not intentionally saved by us</p>
+            <p className="text-xs text-slate-600 dark:text-slate-300">Not intentionally saved by us</p>
           </div>
           <div>
             <div className="text-2xl mb-1">🆓</div>
             <p className="font-semibold text-slate-800 dark:text-slate-100 text-sm">Free to try</p>
-            <p className="text-xs text-slate-600">1/browser/month, no account</p>
+            <p className="text-xs text-slate-600 dark:text-slate-300">1/browser/month, no account</p>
           </div>
           <div>
             <div className="text-2xl mb-1">⚡</div>
             <p className="font-semibold text-slate-800 dark:text-slate-100 text-sm">10 MB</p>
-            <p className="text-xs text-slate-600">Maximum file size</p>
+            <p className="text-xs text-slate-600 dark:text-slate-300">Maximum file size</p>
           </div>
         </div>
 
