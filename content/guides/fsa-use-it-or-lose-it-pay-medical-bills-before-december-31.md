@@ -1,7 +1,7 @@
 ---
 slug: fsa-use-it-or-lose-it-pay-medical-bills-before-december-31
-title: "How Do You Use FSA Money Before December 31 in 2026?"
-description: "Have FSA money left and a December 31 deadline? Pay outstanding medical bills first, check for a grace period or carryover, and keep receipts for every claim."
+title: "Will You Lose Your FSA Money on December 31, 2026?"
+description: "FSA money left with a December 31 deadline? Pay the medical bills you already owe first, then check your plan for a grace period or the $680 carryover and work the December checklist so nothing is forfeited."
 publishedAt: "2026-11-10"
 reviewedAt: "2026-11-10"
 keywords:
