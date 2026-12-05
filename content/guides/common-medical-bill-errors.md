@@ -134,7 +134,7 @@ For any of the six issues, keep a simple record:
 - A reference number, promised next step, and expected response date
 - Copies of correspondence and corrected documents
 
-Do not send original records. Share only what the provider, plan, or authorized agency needs to evaluate the issue. If a routine call does not resolve the mismatch, use the separated provider, insurer, and debt-collector processes in [How Do You Dispute a Medical Bill in 2026?](/guides/how-to-dispute-a-medical-bill).
+Do not send original records. Share only what the provider, plan, or authorized agency needs to evaluate the issue. If a routine call does not resolve the mismatch, use the separated provider, insurer, and debt-collector processes in [How Do You Dispute a Medical Bill in 2026?](/guides/how-to-dispute-a-medical-bill). Once you have found an error, [How Do You Correct Medical Billing Errors in 2026?](/guides/how-to-correct-medical-billing-errors) walks through the correction process itself: who fixes which error, what to send each office, and how to confirm the fix in writing before you pay.
 
 ## Sources
 
