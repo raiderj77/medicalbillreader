@@ -74,6 +74,8 @@ State law fills part of the ground gap, state by state. California's AB 716, eff
 - **Supplies and services:** does every charged item appear in the report?
 - **The transport itself:** a charge for transport when you were treated on scene and not transported, or transported by a different service, is a flat error.
 
+Any mismatch this audit turns up is a billing error, and the correction runs through the billing office in writing: [How Do You Correct Medical Billing Errors in 2026?](/guides/how-to-correct-medical-billing-errors) walks through who fixes which error and how to confirm the corrected bill before you pay.
+
 ## A worked example (fictional)
 
 A ground ambulance bill shows an ALS base rate and 18 miles of mileage, total $2,150. The run report describes oxygen and monitoring only, which is BLS-level care, and the trip from the pickup address to the hospital measures 11 miles. The patient writes to the billing office with both documents and asks two questions: what in the report supports the ALS level, and how was the mileage calculated? The corrected bill arrives at the BLS rate with 11 miles, total $1,180, and the insurer reprocesses its share from there. The numbers are invented; the audit, comparing the billed level and mileage against the crew's own report, is the part to copy.

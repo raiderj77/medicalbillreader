@@ -93,7 +93,7 @@ This happens more than it should: the provider's ledger and the collector's file
 
 ## Keep the paper trail
 
-Every step above runs on documents: the validation notice, your dispute letter and its mailing receipt, the itemized bill, the EOB, and the provider's recall or correction letter. Keep them together until the account is closed in writing and your credit reports agree. If you need a structured look at the bill itself before you start, the [free bill scan](/#analyzer) will organize it and the EOB into plain English and suggest the questions to verify.
+Every step above runs on documents: the validation notice, your dispute letter and its mailing receipt, the itemized bill, the EOB, and the provider's recall or correction letter. Keep them together until the account is closed in writing and your credit reports agree. When the underlying bill itself is wrong, the correction runs through the provider and insurer at the source: [How Do You Correct Medical Billing Errors in 2026?](/guides/how-to-correct-medical-billing-errors) covers that correction process step by step. If you need a structured look at the bill itself before you start, the [free bill scan](/#analyzer) will organize it and the EOB into plain English and suggest the questions to verify.
 
 ## Sources
 
