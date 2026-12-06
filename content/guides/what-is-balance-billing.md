@@ -127,7 +127,7 @@ This is the objection that stalls most people. The provider's bill shows the ful
 1. **Match the documents.** Provider, facility, service date, and service on the bill and the EOB must be the same claim.
 2. **Find the allowed amount on the EOB.** Every balance question starts from this number.
 3. **Separate your cost sharing.** Identify the deductible, copay, and coinsurance the EOB assigns to you. Those are plan amounts.
-4. **Isolate the gap.** Subtract the allowed amount and anything already paid from the provider's charge. What remains, if the provider is asking you for it, is the balance bill.
+4. **Isolate the gap.** Subtract the allowed amount from the provider's charge. That difference is the balance bill, if the provider is asking you for it. What your plan already paid went toward the allowed amount, so do not subtract it a second time.
 5. **Decide which rule applies.** Protected, chosen out-of-network, ground ambulance, or in-network error, using the table above.
 6. **Run the scan before you call.** The [free bill scan](/#analyzer) organizes the bill and EOB fields so the deductible, allowed amount, and balance are visible on one page when you talk to the plan or the billing office.
 
