@@ -48,6 +48,8 @@ A deductible is an amount a member may owe for covered care before the plan begi
 
 That does not mean every covered service is treated the same way. Some plans cover specified services before the deductible. A plan can also have separate in-network and out-of-network deductibles, individual and family deductibles, or different rules for prescriptions and medical care.
 
+For the full definition on its own, including what counts toward the total and the 2026 high deductible health plan thresholds, see the [deductible definition guide](/guides/deductible-definition).
+
 Look for two figures in the plan portal or EOB: the total deductible and the amount credited so far. Claims can process in a different order from the order in which visits occurred, so the remaining amount may change while claims are pending.
 
 ## What is a copay?
