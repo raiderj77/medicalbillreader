@@ -31,7 +31,7 @@ faqs:
 
 There is no single deadline, in federal law, for how long a hospital has to bill you as a patient. The deadlines that decide an old bill live one level up. Your insurer's contract with the provider sets a timely filing limit for the claim itself. Medicare sets its own filing deadline by regulation. A few states set billing deadlines of their own. So when a bill shows up a year after treatment, the useful question is not "is this too late?" but "which clock was running, and did anyone miss it?" If the provider missed the insurer's filing deadline on in-network care, the late bill is usually the provider's problem. If every claim was filed on time and the processing was simply slow, the bill may be entirely valid, just old.
 
-Before you pay or panic, run the statement through Medical Bill Reader's [free bill scan](/#analyzer). It organizes the bill and your explanation of benefits (EOB) in plain English, which is what you need in front of you for every step below.
+Start with your itemized bill and your plan’s explanation of benefits (EOB), or your Medicare Summary Notice for Original Medicare. [See a fictional example](/sample-medical-bill-report). No upload is needed.
 
 ## Three different clocks, often confused
 
@@ -44,16 +44,16 @@ The [dispute deadline guide](/guides/how-long-to-dispute-a-medical-bill) covers 
 ## How these deadlines actually work
 
 - **Insurer timely filing limits are contract terms.** Each plan sets its own filing window for in-network and out-of-network claims. The window is in the provider's contract and the plan's provider manual, which is why no honest guide can quote you one number for all plans. Your insurer can tell you the limit that applied to your claim and whether the claim met it.
-- **Medicare's rule is federal and specific.** Medicare claims must be filed by December 31 of the calendar year after the year the service was furnished, with services furnished in the last three months of a year getting until December 31 of the second following year. A claim filed after that is denied as untimely, and a provider that missed the deadline generally cannot bill the beneficiary for it.
+- **Original Medicare has a federal claim deadline.** The provider generally has one calendar year after the date services were furnished to submit a claim. Limited exceptions apply. This is a deadline to file a claim with Medicare, not a deadline to send you a hospital bill. If the provider was responsible for the late filing and your request for payment was timely (or would have been but for the provider’s failure to obtain it), the provider generally may charge only the deductible or coinsurance that would have applied if Medicare paid. A late claim by itself does not tell you what you owe.
 - **State law is a patchwork.** Some states set deadlines for particular billing situations or ban billing a patient when a claim was denied for the provider's late filing. Most states do not set a general patient-billing deadline at all. Your state insurance department can tell you which side of that line your state is on.
-- **The EOB is the scoreboard.** Whatever the clocks say, the explanation of benefits for the date of service shows what was billed, when the claim was received, what was paid, and what the plan says you owe. The [EOB reading guide](/guides/how-to-read-an-eob) walks through those fields.
+- **Check the insurer’s statement.** An EOB or Medicare Summary Notice can help you see how the claim was processed and what you may owe. If you do not see the date the payer received the claim or the reason it was denied, ask the payer. The [EOB reading guide](/guides/how-to-read-an-eob) explains how to read a plan’s statement.
 
 ## The clocks, side by side
 
 | Clock | Who sets it | What happens when it is missed | Who usually absorbs the loss |
 | --- | --- | --- | --- |
 | Insurer timely filing limit | The plan's contract with the provider | Claim denied as untimely | The in-network provider, under most contracts |
-| Medicare filing deadline | Federal regulation | Claim denied as untimely | The provider; the beneficiary generally cannot be billed for the missed deadline |
+| Original Medicare claim filing | Federal regulation: generally one calendar year after service, with exceptions | The claim may be denied as late | Check the claim notice and whether the provider was responsible |
 | State billing deadline, where one exists | State law | Varies by state, from write-off duties to complaint exposure | Varies by state |
 | Provider's own billing policy | The provider | Nothing automatic; the bill is late, not void | The patient, if the underlying claim was handled on time |
 | Statute of limitations on the debt | State law | The creditor loses the ability to win a lawsuit over the debt | The creditor, for court purposes |
@@ -64,7 +64,7 @@ The [dispute deadline guide](/guides/how-long-to-dispute-a-medical-bill) covers 
 
 **Step 2: Get the itemized bill.** Ask the billing office for the itemized statement for that date of service, and ask two direct questions: when was the claim submitted to my insurer, and why is the patient bill being sent now? The [itemized bill guide](/guides/how-to-get-itemized-hospital-bill) covers the request.
 
-**Step 3: Get the EOB and read the denial or payment reason.** Your insurer's explanation of benefits shows the claim received date and how it was resolved. If there is no EOB at all, the claim may never have been submitted, which is its own answer. The [free bill scan](/#analyzer) can line the two documents up in plain English before you start calling.
+**Step 3: Get the EOB or Medicare Summary Notice.** If it does not show when the payer received the claim, why it was denied, or what the payer says you owe, ask the payer. If you cannot find a claim, ask both the payer and the billing office whether one was received.
 
 **Step 4: Ask the insurer the timely filing question outright.** Call the number on your card and ask: what was the timely filing limit for this claim, was it met, and if the claim was denied as untimely, is my patient responsibility zero? Ask for the answer in writing or through the plan's message portal so you have it on paper.
 
@@ -85,17 +85,19 @@ You probably did sign a standard financial agreement at registration, and hospit
 - **Claim denied as untimely, in-network care:** provider's loss in most cases. Best route: insurer confirmation in writing, then the billing office write-off request.
 - **Claim filed on time, processed slowly, amount matches the EOB:** the bill is old but valid. Best route: verify the lines, then pay, assistance, or negotiation.
 - **No insurance at the time of service:** timely filing limits do not apply to you. Best route: financial assistance, the hospital's self-pay pricing, and negotiation; check whether a state billing rule covers your case.
-- **Medicare was the payer:** the federal filing deadline controls, and a missed deadline generally cannot be converted into a bill to you. Best route: the Medicare summary notice for the claim, then the provider.
+- **Original Medicare was the payer:** Check the Medicare Summary Notice and ask the provider when the claim was filed and why it was denied. Do not assume that late filing makes the balance zero or that it is yours to pay.
 - **The bill is for a deceased family member or an estate:** different rules again, set by state probate law. Do not pay from your own funds until the estate's responsibility is clear.
 
 ## Before you pay anything
 
-Old bills compress every medical billing problem into one envelope: possible errors, possible insurance failures, possible assistance you never knew about, and a deadline question on top. The order of operations is documents first, the timely filing question second, and payment last, only when the itemized bill and the EOB agree and the timing checks out. If you want the two documents organized before you start, the [free bill scan](/#analyzer) will do that part in plain English.
+Old bills compress every medical billing problem into one envelope: possible errors, possible insurance failures, possible assistance you never knew about, and a deadline question on top. The order of operations is documents first, the timely filing question second, and payment last, only when the itemized bill and the EOB agree and the timing checks out. [See a fictional side-by-side example](/sample-medical-bill-report), with no upload required.
 
 ## Sources
 
 - U.S. Department of Labor, [Filing a claim for your health benefits](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-benefits)
 - CMS, [Medicare Claims Processing Manual, chapter 1: general billing requirements](https://www.cms.gov/files/document/clm104c01.pdf)
+- CMS, [Medicare claim filing deadlines and beneficiary charges, sections 70 and 70.4](https://www.cms.gov/files/document/r12909cp.pdf#page=6)
+- Medicare.gov, [Understanding your Medicare Summary Notice](https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice)
 - CMS, [Dispute a medical bill](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/dispute-bill)
 - HealthCare.gov, [Internal appeals](https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/)
 
