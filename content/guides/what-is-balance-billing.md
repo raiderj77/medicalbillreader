@@ -1,6 +1,6 @@
 ---
 slug: what-is-balance-billing
-title: "What Is Balance Billing? Your Deductible Explained (2026)"
+title: "What Is Balance Billing? Definition and Examples (2026)"
 description: "Balance billing is the gap between a provider's charge and your plan's allowed amount, billed to you. See when it is prohibited, when it is allowed, and how it interacts with your deductible."
 publishedAt: "2026-12-06"
 reviewedAt: "2026-12-06"
